@@ -16,7 +16,9 @@ targets:
     type: application
     platform: iOS
     sources:
-      - App
+      - path: App
+        excludes:
+          - ScreenTime.entitlements
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: si.martinek.screentime
@@ -24,4 +26,5 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: Screen Time
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: App/ScreenTime.entitlements
         TARGETED_DEVICE_FAMILY: "1"
